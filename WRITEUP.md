@@ -2,6 +2,12 @@
 
 *Tagline: Find the rule behind a wrong answer, then show where it breaks.*
 
+## Why this project
+
+ConstructEd asks for tools that build understanding, not just right answers. A wrong answer is a good place to start, because it often shows exactly how a student is thinking. Most quizzes throw that information away and keep only the score.
+
+Bug Finder keeps it. It treats a wrong answer as evidence of a method, works out what that method is, and gives the student a reason to change it.
+
 ## The problem
 
 Three students work out 52 − 38. One writes 26, one writes 24 and one writes 20. All three are marked wrong, but they made three different mistakes:
