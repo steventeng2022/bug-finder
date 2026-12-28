@@ -31,7 +31,7 @@ Bug Finder covers adding fractions, comparing decimals and column subtraction.
 3. **It shows where the rule breaks.** For example, if you add tops and bottoms, 1/2 + 1/2 comes to 1/2, so adding the second half did nothing.
 4. **It checks again.** The student gets three new questions on which the old rule always fails.
 
-If the answers fit no known rule, it says so and does not guess. You can also watch it diagnose a simulated student with its reasoning on screen.
+If the answers do not clearly fit one rule, it does not guess, although it can miss a rule it does not know (see Evaluation). You can also watch it diagnose a simulated student with its reasoning on screen.
 
 ## How it works
 
@@ -81,7 +81,7 @@ Testing also caught a mistake in my own evaluation. At first, no decimal questio
 
 ## AI use
 
-Claude Code was used to develop the concept, code, evaluation and a draft of this write-up. The product itself does not use AI.
+Claude Code was used to develop the concept, code, evaluation, demo video and a draft of this write-up. The product itself does not use AI.
 
 ## References
 
