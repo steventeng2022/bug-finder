@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bug Finder</title>
+<meta name="description" content="Finds the rule behind a student's wrong answers, then shows where that rule breaks.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <button class="brand" id="home" type="button">Bug Finder</button>
+  <label class="switch"><input type="checkbox" id="showThinking"> Show its reasoning</label>
+</header>
+<div class="layout" id="layout">
+  <main id="stage" tabindex="-1"></main>
+  <aside id="thinking" aria-label="Current reasoning" hidden></aside>
+</div>
+<footer>Runs entirely in your browser. No answers are sent or saved. Tested on simulated students only, not yet with real ones.</footer>
+<noscript>Bug Finder needs JavaScript to run.</noscript>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
